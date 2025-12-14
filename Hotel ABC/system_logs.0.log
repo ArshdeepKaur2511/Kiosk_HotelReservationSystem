@@ -1,0 +1,497 @@
+Aug 08, 2025 8:41:55 A.M. com.hotelabc.controller.LoginController handleLogin
+SEVERE: Exception during login process
+java.sql.SQLSyntaxErrorException: Unknown column 'password' in 'where clause'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:1056)
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.authenticateAdmin(LoginController.java:92)
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.handleLogin(LoginController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+Aug 08, 2025 8:42:05 A.M. com.hotelabc.controller.LoginController handleLogin
+SEVERE: Exception during login process
+java.sql.SQLSyntaxErrorException: Unknown column 'password' in 'where clause'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:1056)
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.authenticateAdmin(LoginController.java:92)
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.handleLogin(LoginController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+Aug 08, 2025 8:42:19 A.M. com.hotelabc.controller.LoginController handleLogin
+SEVERE: Exception during login process
+java.sql.SQLSyntaxErrorException: Unknown column 'password' in 'where clause'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:1056)
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.authenticateAdmin(LoginController.java:92)
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.handleLogin(LoginController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+Aug 08, 2025 8:48:48 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 8:48:48 A.M. com.hotelabc.controller.LoginController handleLogin
+SEVERE: Exception during login process
+java.sql.SQLSyntaxErrorException: Unknown column 'password' in 'where clause'
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeQuery(ClientPreparedStatement.java:1056)
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.authenticateAdmin(LoginController.java:93)
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.handleLogin(LoginController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+Aug 08, 2025 8:50:25 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 8:50:25 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 8:50:25 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 8:50:25 A.M. com.hotelabc.controller.LoginController handleLogin
+SEVERE: Exception during login process
+java.lang.NullPointerException: Cannot invoke "javafx.scene.control.Label.setText(String)" because "this.messageLabel" is null
+	at com.senecacollege.hotelabc/com.hotelabc.controller.LoginController.handleLogin(LoginController.java:62)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:77)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at javafx.base/com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:275)
+	at javafx.fxml/com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml/javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1852)
+	at javafx.fxml/javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1724)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Node.fireEvent(Node.java:8792)
+	at javafx.controls/javafx.scene.control.Button.fire(Button.java:203)
+	at javafx.controls/com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:208)
+	at javafx.controls/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:234)
+	at javafx.base/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:191)
+	at javafx.base/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.base/javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.graphics/javafx.scene.Scene$MouseHandler.process(Scene.java:3897)
+	at javafx.graphics/javafx.scene.Scene.processMouseEvent(Scene.java:1878)
+	at javafx.graphics/javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2623)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:138)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at javafx.graphics/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at javafx.graphics/com.sun.glass.ui.View.handleMouseEvent(View.java:557)
+	at javafx.graphics/com.sun.glass.ui.View.notifyMouse(View.java:943)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at javafx.graphics/com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:184)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+Aug 08, 2025 8:52:13 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 8:52:13 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 8:52:13 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:02:25 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin2
+Aug 08, 2025 9:02:25 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: false
+Aug 08, 2025 9:02:31 A.M. com.hotelabc.controller.LoginController handleLogin
+WARNING: Failed login attempt for username: admin2
+Aug 08, 2025 9:02:43 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin2
+Aug 08, 2025 9:02:43 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:02:43 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin2
+Aug 08, 2025 9:04:50 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:04:50 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:04:50 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:21:26 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:21:26 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:21:26 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:26:12 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:26:12 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: false
+Aug 08, 2025 9:26:14 A.M. com.hotelabc.controller.LoginController handleLogin
+WARNING: Failed login attempt for username: admin1
+Aug 08, 2025 9:26:22 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:26:22 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:26:22 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:30:53 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:30:53 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:30:53 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:32:07 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:32:07 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:32:07 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:34:23 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:34:23 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:34:23 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:35:30 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:35:30 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:35:30 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:39:17 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:39:17 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:39:17 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 9:57:48 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 9:57:48 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 9:57:48 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:07:26 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:07:26 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:07:26 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:09:01 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:09:01 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:09:01 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:24:32 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:24:32 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:24:32 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:30:13 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:30:13 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:30:13 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:32:33 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:32:33 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:32:33 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:34:53 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:34:53 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:34:53 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:39:22 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:39:22 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:39:22 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:41:58 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:41:58 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:41:58 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 10:47:28 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 10:47:28 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 10:47:28 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 11:00:14 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 11:00:14 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 11:00:14 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 11:03:28 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 11:03:28 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 11:03:28 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 11:13:22 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 11:13:22 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 11:13:22 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 11:39:31 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 11:39:31 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 11:39:31 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 11:41:31 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 11:41:31 A.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 11:41:31 A.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 12:04:49 P.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 12:04:49 P.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 12:04:50 P.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1
+Aug 08, 2025 12:07:01 P.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: Authenticating user: admin1
+Aug 08, 2025 12:07:01 P.M. com.hotelabc.controller.LoginController authenticateAdmin
+INFO: User exists: true
+Aug 08, 2025 12:07:01 P.M. com.hotelabc.controller.LoginController handleLogin
+INFO: Admin logged in successfully: admin1

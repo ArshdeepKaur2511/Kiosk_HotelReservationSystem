@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hotelabc.controller.AdminRoomManagementController">
+   <children>
+      <Label layoutX="216.0" layoutY="22.0" text="Admin Room Management">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="33.0" layoutY="72.0" text="Filter by Room Type:" />
+      <Label layoutX="318.0" layoutY="72.0" text="Filter By Status: " />
+      <ComboBox fx:id="typeFilterComboBox" layoutX="150.0" layoutY="68.0" prefWidth="150.0" />
+      <ComboBox fx:id="statusFilterComboBox" layoutX="409.0" layoutY="68.0" prefWidth="150.0" />
+      <Button fx:id="filterBtn" layoutX="261.0" layoutY="115.0" mnemonicParsing="false" text="Apply Filter" />
+      <TableView fx:id="tableView" editable="true" layoutX="72.0" layoutY="157.0" prefHeight="152.0" prefWidth="453.0">
+        <columns>
+          <TableColumn fx:id="colRoomId" prefWidth="75.0" text="ID" />
+          <TableColumn fx:id="colRoomType" prefWidth="75.0" text="Type" />
+            <TableColumn fx:id="colBeds" prefWidth="75.0" text="Beds" />
+            <TableColumn fx:id="colPrice" prefWidth="75.0" text="Price" />
+            <TableColumn fx:id="colStatus" prefWidth="75.0" text="Status" />
+            <TableColumn fx:id="colActions" prefWidth="75.0" text="Actions" />
+        </columns>
+      </TableView>
+      <Button fx:id="addNewRoomBtn" layoutX="434.0" layoutY="333.0" mnemonicParsing="false" text="Add New Room" />
+      <Button fx:id="backToDashboardBtn" layoutX="72.0" layoutY="333.0" mnemonicParsing="false" text="Back to Dashboard" />
+   </children>
+</AnchorPane>

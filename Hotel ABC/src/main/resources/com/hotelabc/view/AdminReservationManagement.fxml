@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="428.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hotelabc.controller.AdminReservationManagementController">
+   <children>
+      <Label layoutX="221.0" layoutY="25.0" text="Reservation Management">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="64.0" layoutY="67.0" text="Search by Guest ID/Name/Reservation ID:" />
+      <Label layoutX="64.0" layoutY="106.0" text="Filter by Status:" />
+      <TextField fx:id="searchField" layoutX="300.0" layoutY="63.0" />
+      <ComboBox fx:id="statusFilterComboBox" layoutX="159.0" layoutY="102.0" prefWidth="150.0" />
+      <Button fx:id="filterBtn" layoutX="354.0" layoutY="102.0" mnemonicParsing="false" onAction="#onFilterClicked" text="Apply Filter" />
+      <Button fx:id="backToDashboardBtn" layoutX="431.0" layoutY="376.0" mnemonicParsing="false" onAction="#onBackToDashboardClicked" text="Back to Dashboard" />
+      <TableView fx:id="tableView" layoutX="15.0" layoutY="143.0" prefHeight="200.0" prefWidth="570.0">
+        <columns>
+          <TableColumn fx:id="colReservationId" prefWidth="62.66668510437012" text="ResID" />
+          <TableColumn fx:id="colGuestId" prefWidth="60.666664123535156" text="GuestID" />
+            <TableColumn fx:id="colRoomId" prefWidth="71.33334350585938" text="RoomID" />
+            <TableColumn fx:id="colCheckin" prefWidth="75.33329772949219" text="Check-in" />
+            <TableColumn fx:id="colCheckout" prefWidth="73.33331298828125" text="Check-Out" />
+            <TableColumn fx:id="colNumberOfGuests" prefWidth="92.0" text="Guests" />
+            <TableColumn fx:id="colStatus" prefWidth="56.000030517578125" text="Status" />
+            <TableColumn fx:id="colActions" prefWidth="74.0" text="Actions" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

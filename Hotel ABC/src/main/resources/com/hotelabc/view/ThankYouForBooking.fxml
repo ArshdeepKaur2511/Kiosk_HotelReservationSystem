@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hotelabc.controller.ThankYouForBookingController">
+   <children>
+      <Label layoutX="112.0" layoutY="123.0" text="Thank you for making a reservation with us!">
+         <font>
+            <Font name="System Italic" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="194.0" layoutY="174.0" text="Confirm and pay at the front desk.">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button fx:id="mainBtn" layoutX="260.0" layoutY="305.0" mnemonicParsing="false" text="Back to Main" />
+      <Label fx:id="reservationIDLabel" layoutX="194.0" layoutY="213.0" text="Reservation ID:" />
+      <Label fx:id="guestIdLabel" layoutX="210.0" layoutY="246.0" text="Guest ID:" />
+   </children>
+</AnchorPane>

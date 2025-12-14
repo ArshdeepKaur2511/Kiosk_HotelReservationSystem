@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="490.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hotelabc.controller.BillSummaryController">
+   <children>
+      <Label layoutX="260.0" layoutY="22.0" text="Bill Summary">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="guestNameLabel" layoutX="83.0" layoutY="78.0" text="Guest's Name:" />
+      <Label fx:id="roomTypeLabel" layoutX="89.0" layoutY="117.0" text="Room Type:" />
+      <Label fx:id="checkinDateLabel" layoutX="82.0" layoutY="167.0" text="Check-in Date:" />
+      <Label fx:id="checkoutDateLabel" layoutX="78.0" layoutY="199.0" text="Check-out Date:" />
+      <Label fx:id="numberOfGuestsLabel" layoutX="71.0" layoutY="228.0" text="Number of Guests:" />
+      <Label fx:id="estimatedTotalLabel" layoutX="79.0" layoutY="263.0" text="Estimated Total:" />
+      <Label fx:id="confirmGuestNameLabel" layoutX="203.0" layoutY="78.0" prefHeight="17.0" prefWidth="335.0" />
+      <Label fx:id="confirmCheckinLabel" layoutX="188.0" layoutY="167.0" prefHeight="17.0" prefWidth="223.0" />
+      <Label fx:id="confirmCheckoutLabel" layoutX="188.0" layoutY="199.0" prefHeight="17.0" prefWidth="223.0" />
+      <Label fx:id="confirmGuestsLabel" layoutX="189.0" layoutY="228.0" prefHeight="17.0" prefWidth="215.0" />
+      <Label fx:id="confirmEstimatedTotalLabel" layoutX="203.0" layoutY="263.0" prefHeight="17.0" prefWidth="215.0" />
+      <Button fx:id="confirmBookingBtn" layoutX="444.0" layoutY="421.0" mnemonicParsing="false" onAction="#confirmBooking" text="Confirm and Book" />
+      <Button fx:id="backBtn" layoutX="51.0" layoutY="421.0" mnemonicParsing="false" onAction="#backToConfirmReservation" text="Back" />
+      <Label layoutX="96.0" layoutY="302.0" text="Discount:" />
+      <TextField fx:id="discountField" layoutX="203.0" layoutY="298.0" prefHeight="25.0" prefWidth="193.0" />
+      <Label fx:id="taxLabel" layoutX="107.0" layoutY="346.0" text="Tax:" />
+      <Label fx:id="totalLabel" layoutX="103.0" layoutY="382.0" text="Total:" />
+      <Label fx:id="confirmTaxLabel" layoutX="203.0" layoutY="346.0" prefHeight="17.0" prefWidth="156.0" />
+      <Label fx:id="confirmTotalLabel" layoutX="203.0" layoutY="382.0" prefHeight="17.0" prefWidth="164.0" />
+      <TextArea fx:id="confirmRoomTypeTextArea" layoutX="203.0" layoutY="104.0" prefHeight="44.0" prefWidth="193.0" />
+   </children>
+</AnchorPane>

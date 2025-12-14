@@ -1,0 +1,65 @@
+PRAGMA foreign_keys = ON;
+
+CREATE TABLE IF NOT EXISTS admins (
+  admin_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  username TEXT NOT NULL UNIQUE,
+  password_hash TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS guests (
+  guest_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  phone TEXT NOT NULL,
+  email TEXT,
+  address TEXT
+);
+
+CREATE TABLE IF NOT EXISTS rooms (
+  room_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  room_type TEXT NOT NULL,
+  number_of_beds INTEGER,
+  price REAL,
+  status TEXT -- AVAILABLE, OCCUPIED, OUT_OF_SERVICE
+);
+
+CREATE TABLE IF NOT EXISTS reservations (
+  reservation_id TEXT PRIMARY KEY,
+  guest_id INTEGER NOT NULL,
+  room_id INTEGER,
+  checkin_date TEXT NOT NULL,  -- ISO yyyy-MM-dd
+  checkout_date TEXT NOT NULL,
+  number_of_guests INTEGER NOT NULL,
+  status TEXT, -- BOOKED, CANCELLED, CHECKED_OUT, CONFIRMED
+  FOREIGN KEY (guest_id) REFERENCES guests(guest_id),
+  FOREIGN KEY (room_id) REFERENCES rooms(room_id)
+);
+
+CREATE TABLE IF NOT EXISTS bills (
+  bill_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  reservation_id TEXT,
+  amount REAL,
+  tax REAL,
+  discount REAL,
+  total_amount REAL,
+  FOREIGN KEY (reservation_id) REFERENCES reservations(reservation_id)
+);
+
+CREATE TABLE IF NOT EXISTS feedback (
+  feedback_id INTEGER PRIMARY KEY AUTOINCREMENT,
+  guest_id INTEGER,
+  reservation_id TEXT,
+  rating INTEGER,
+  comments TEXT,
+  FOREIGN KEY (guest_id) REFERENCES guests(guest_id),
+  FOREIGN KEY (reservation_id) REFERENCES reservations(reservation_id)
+);
+
+-- Insert two admin users (passwords should be hashed in real app; here plain sample)
+INSERT OR IGNORE INTO admins(username, password_hash) VALUES ('admin1', 'admin1pass');
+INSERT OR IGNORE INTO admins(username, password_hash) VALUES ('admin2', 'admin2pass');
+
+-- (Optional) Insert some rooms
+INSERT OR IGNORE INTO rooms(room_type, number_of_beds, price, status) VALUES ('SINGLE', 1, 80.0, 'AVAILABLE');
+INSERT OR IGNORE INTO rooms(room_type, number_of_beds, price, status) VALUES ('DOUBLE', 2, 120.0, 'AVAILABLE');
+INSERT OR IGNORE INTO rooms(room_type, number_of_beds, price, status) VALUES ('DELUX', 1, 160.0, 'AVAILABLE');
+INSERT OR IGNORE INTO rooms(room_type, number_of_beds, price, status) VALUES ('PENTHOUSE', 2, 250.0, 'AVAILABLE');

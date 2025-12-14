@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hotelabc.controller.SelectRoomsController">
+   <children>
+      <Label layoutX="246.0" layoutY="47.0" text="Select Rooms">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Label fx:id="estimatePriceLabel" layoutX="73.0" layoutY="278.0" text="Estimate Price:" />
+      <Button fx:id="checkoutBtn" layoutX="56.0" layoutY="318.0" mnemonicParsing="false" text="Back to Check-out Date" onAction="#handleBackToCheckoutDate" />
+      <Button fx:id="enterDetailsBtn" layoutX="398.0" layoutY="318.0" mnemonicParsing="false" text="Enter Details" onAction="#handleEnterDetails"/>
+      <Label layoutX="135.0" layoutY="105.0" text="Single (Maximum 2 people):" />
+      <Label layoutX="131.0" layoutY="149.0" text="Double (Maximum 4 people):" />
+      <Label layoutX="133.0" layoutY="191.0" text="Deluxe (Maximum 2 people):" />
+      <Label layoutX="110.0" layoutY="230.0" text="PentHouse (Maximum 2 people):" />
+      <Spinner fx:id="spinnerSingleRoom" layoutX="323.0" layoutY="101.0" />
+      <Spinner fx:id="spinnerDoubleRoom" layoutX="323.0" layoutY="145.0" />
+      <Spinner fx:id="spinnerDeluxeRoom" layoutX="324.0" layoutY="187.0" />
+      <Spinner fx:id="spinnerPentHouse" layoutX="324.0" layoutY="226.0" />
+   </children>
+</AnchorPane>

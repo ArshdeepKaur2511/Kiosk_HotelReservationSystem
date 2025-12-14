@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hotelabc.controller.KioskFeedbackController">
+   <children>
+      <Label layoutX="235.0" layoutY="29.0" text="Share Your Feedback">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="96.0" layoutY="84.0" text="Phone Number:" />
+      <Label layoutX="69.0" layoutY="123.0" text="Reservation ID (Optional):" />
+      <Label layoutX="104.0" layoutY="159.0" text="Rating (1-5):" />
+      <Label layoutX="107.0" layoutY="191.0" text="Comments:" />
+      <TextField fx:id="phoneNumberField" layoutX="226.0" layoutY="80.0" prefHeight="25.0" prefWidth="200.0" />
+      <TextField fx:id="reservationIdField" layoutX="226.0" layoutY="119.0" prefHeight="25.0" prefWidth="200.0" />
+      <ComboBox fx:id="ratingComboBox" layoutX="225.0" layoutY="155.0" prefHeight="25.0" prefWidth="200.0" />
+      <TextArea fx:id="commentsArea" layoutX="225.0" layoutY="191.0" prefHeight="90.0" prefWidth="200.0" promptText="comment here" />
+      <Label fx:id="messageLabel" layoutX="71.0" layoutY="295.0" prefHeight="17.0" prefWidth="0.0" text="m" />
+      <Button fx:id="backToMainBtn" layoutX="53.0" layoutY="335.0" mnemonicParsing="false" text="Back to Main" onAction="#handleBackToMain"/>
+      <Button fx:id="submitFeedbackBtn" layoutX="439.0" layoutY="335.0" mnemonicParsing="false" text="Submit Feedback" onAction="#handleSubmitFeedback"/>
+   </children>
+</AnchorPane>
